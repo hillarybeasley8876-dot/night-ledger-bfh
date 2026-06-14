@@ -1,0 +1,9 @@
+﻿VerticalSlice/Intermediate/
+VerticalSlice/Saved/
+VerticalSlice/Binaries/
+VerticalSlice/Build/
+VerticalSlice/DerivedDataCache/
+*.uasset
+*.umap
+*.ubulk
+*.uexp

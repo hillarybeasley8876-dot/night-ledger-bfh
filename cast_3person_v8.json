@@ -1,0 +1,63 @@
+{
+  "version": "v8",
+  "anchor_hook": "灵异直播团队拍爆款直播",
+  "anchor_mood_line": "灵不灵不重要,流量是真的。",
+  "team_size": 3,
+  "cast": [
+    {
+      "id": "captain",
+      "name": "王怼怼",
+      "age": 32,
+      "tenure_years": 6,
+      "background": "前 MCN 签约主播,后自组队",
+      "signature_quote": "我签了对赌,灵不灵我都要拍完",
+      "dramatic_role": "推进者",
+      "catchphrase": "流量今天不拿,明天就被超管封了",
+      "trait_scores": {
+        "ghost_affinity": 3.5,
+        "commercial_compromise": 4.0,
+        "industry_meme_density": 5.0
+      },
+      "sample_line": "弹幕说关播?弹幕算 KPI 吗?不算就闭嘴。"
+    },
+    {
+      "id": "cameraman",
+      "name": "林怂怂",
+      "age": 28,
+      "tenure_years": 3,
+      "background": "前婚庆摄像,误入灵异圈",
+      "signature_quote": "我只管画面,但我看到的我都不说",
+      "dramatic_role": "见证者",
+      "catchphrase": "我这机位好像看到什么了……没事没事",
+      "trait_scores": {
+        "ghost_affinity": 4.5,
+        "commercial_compromise": 2.0,
+        "industry_meme_density": 3.0
+      },
+      "sample_line": "怼怼,你机位我给你换一下,不是,这边好像……算了你说继续就继续。"
+    },
+    {
+      "id": "director",
+      "name": "陈切切",
+      "age": 35,
+      "tenure_years": 10,
+      "background": "前传统电视导播,转直播",
+      "signature_quote": "我负责让你们看到我想让你们看到的",
+      "dramatic_role": "信息控制者",
+      "catchphrase": "3-2-1,切。刚才那一帧,观众没看到",
+      "trait_scores": {
+        "ghost_affinity": 2.0,
+        "commercial_compromise": 5.0,
+        "industry_meme_density": 5.0
+      },
+      "sample_line": "怼怼,你刚才那一秒,全国 80 万观众没看到。我帮你切了,你不用谢我。"
+    }
+  ],
+  "tension_sets": [
+    {"set_id": 1, "name": "队长贪/摄像怂", "trigger": "灵异事件触发瞬间"},
+    {"set_id": 2, "name": "导播贪/队长怂", "trigger": "Sponsor 金主要求删片段"},
+    {"set_id": 3, "name": "摄像怂/导播贪", "trigger": "直播弹幕爆鬼时"}
+  ],
+  "scene": "废弃殡仪馆,开播第 11 分钟,灯光闪一下",
+  "first_dialogue_path": "E:\\AE-CC托管\\BFH\\cast_3person_v8.md"
+}

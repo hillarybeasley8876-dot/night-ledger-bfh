@@ -1,0 +1,87 @@
+{
+  "version": "v8g",
+  "purpose": "借调 #4 People Analytics Followership — Narrative 部门推荐 4 候选",
+  "flow": "09:00-09:30 KM 撞岗预审 → CEO 终裁 10:00-10:30",
+  "candidates": [
+    {
+      "id": 1,
+      "name": "陈选选",
+      "role": "Trigger/Choice 设计师",
+      "tech_stack": ["Trigger/Choice/Consequence 流程设计", "代价曲线建模", "玩家心理曲线", "灵异事件分级", "Sponsor 嵌入点设计"],
+      "level": "Senior",
+      "headcount_pm": 1.0,
+      "monthly_rate_cny": 172500,
+      "function": "BFH 8 事件骨架设计 + Choice 流代价梯度 + 触发条件概率建模",
+      "past_projects": ["BFH 灵异直播 Sprint W1", "角色决策树 v1.0"],
+      "overlap_with_people_analytics_pct": 30,
+      "mood_line_samples": [
+        "灵不灵不重要,流量是真的。",
+        "弹幕说看见了吗?看见了。但 K P I 没了。",
+        "怂怂你机位给我怼近点。——怼怼你机位给我怼近点。"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "王写写",
+      "role": "Haunted Event 剧本编剧",
+      "tech_stack": ["灵异事件剧本结构", "团队对白写作", "灵异节奏 + Sponsor 卡点双轨", "职业梗写作", "弹幕预测"],
+      "level": "Senior",
+      "headcount_pm": 1.0,
+      "monthly_rate_cny": 172500,
+      "function": "BFH 8 事件完整对白版 + 5 角色人物小传 + 团队对白监修",
+      "past_projects": ["BFH 灵异直播 Sprint W1", "5 角色人物小传", "贪怂博弈 3 套对白"],
+      "overlap_with_people_analytics_pct": 25,
+      "mood_line_samples": [
+        "别的直播求打赏,我们求活着下播。",
+        "灵异事件是 KPI 风险,又不是不能扛。",
+        "我们这支团队,要么爆款,要么解散。我选了爆款。"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sponsor 文案手(直播版)",
+      "role": "Sponsor 文案写手",
+      "tech_stack": ["Sponsor 文案 3 类(挑战/暴露/诅咒)", "懂这个直播语境", "笑点 + 危险感双轨", "不违规边界把控"],
+      "level": "中位",
+      "headcount_pm": 0.5,
+      "monthly_rate_cny": 86250,
+      "function": "BFH 12 条 Sponsor 文案 + 文案 × 直播 × 灵异三向共振",
+      "past_projects": ["BFH 灵异直播 Sprint W1 - 3 条 Sponsor 样稿(护身符/手电筒/解梦 App)"],
+      "overlap_with_people_analytics_pct": 38,
+      "mood_line_samples": [
+        "护身符厂家打钱了。主播现在把这张符贴额头上,坚持 60 秒不眨眼,我们送 50 个试用装。掉了?掉了的话……嗯,你自己看弹幕。",
+        "手电筒品牌让我说:主播现在关掉所有灯,只用这支手电照镜子。30 秒。照到什么算什么。品牌方免责,记得是自愿的。",
+        "解梦 App 赞助这期。说实话你刚才那个梦我解不出来,除非你把摄像头怼近点给我看枕头。10 秒。枕头牌子我念一下,反正你已经看过枕头了。"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "监修(团队对白润色)",
+      "role": "对话润色 / 主播语感监修",
+      "tech_stack": ["主播/团队对白口语化润色", "念读节奏 5 关自检", "弹幕反应预期", "5 角色语气分层"],
+      "level": "中位(0.5 人月,候选 3 子职能)",
+      "headcount_pm": 0.5,
+      "monthly_rate_cny": 75000,
+      "function": "BFH 角色对白念读版 v1.0 + 团队吵架对白 + 自检 5 关",
+      "past_projects": ["BFH 灵异直播 Sprint W1 - 5 角色念读版"],
+      "overlap_with_people_analytics_pct": 15,
+      "hr_recommendation": "慎选 — 与候选 3 同职能不同侧重,独立借调价值低;可作内培路径占位",
+      "mood_line_samples": [
+        "原:灵不灵不重要,流量是真的。 → 改:灵不灵?我不管。流量?我要。",
+        "原:3-2-1,切。刚才那一帧,观众没看到。 → 改:3-2-1 切。刚才那帧我掐了,80 万人没看到。不用谢,我有 KPI。",
+        "原:怼怼,要不咱下播吧? → 改:怼怼,要不……不是,我不是怂,我是觉得,要不咱下播吧?就一下下。"
+      ]
+    }
+  ],
+  "narrative_lead_disclosure": {
+    "true_seniors_count": 2,
+    "true_seniors_pm": 2.0,
+    "true_seniors_total_cny": 345000,
+    "mid_level_candidates": 2,
+    "mid_level_pm": 1.0,
+    "mid_level_total_cny": 161250,
+    "highest_overlap_candidate": 3,
+    "highest_overlap_pct": 38,
+    "backfill_plan": "若候选 1+2 借走,叙事侧塌 2.0 人月,王写写升 1.0 + 分包 0.5 仍顶不动,D7 Demo Choice 简化为 2 选 1 + 事件骨架延 W2-H2"
+  }
+}
